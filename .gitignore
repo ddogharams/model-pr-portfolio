@@ -1,0 +1,14 @@
+.DS_Store
+# Node
+/web/node_modules/
+/web/dist/
+
+# Java / Gradle / Maven
+/server/.gradle/
+/server/build/
+/server/out/
+/server/target/
+
+# IDE
+.idea/
+.vscode/
